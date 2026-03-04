@@ -1,6 +1,5 @@
-# Bird-Migration-Tracking-System
-A normalized SQL database system for tracking avian migration routes and species observations, integrated with a Flask backend
 # Bird Migration Tracking System (DBMS)
+A normalized SQL database system for tracking avian migration routes and species observations, integrated with a Flask backend
 
 ## 🚀 Project Overview
 A centralized, data-driven system built to track and analyze avian migration routes and species observations. This project serves as a "Source of Truth" for ornithological records, utilizing an optimized SQL schema to manage complex environmental data.
